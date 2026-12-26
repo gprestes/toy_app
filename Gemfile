@@ -11,7 +11,7 @@ gem 'rails-html-sanitizer', '1.7.1'
 gem 'sdoc',                 '2.6.5', group: :doc
 
 group :development, :test do
-  gem 'sqlite3',     '2.10.2'
+  gem 'sqlite3',     '2.12.0'
   gem 'byebug',      '13.0.0'
   gem 'web-console', '4.3.0'
   gem 'spring',      '4.7.0'
